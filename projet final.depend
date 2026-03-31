@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1714252550 source:c:\users\sirin\onedrive\desktop\aprentissagec\projet final\projet.c
+	<stdio.h>
+	<stdlib.h>
+	<assert.h>
+	"projet.h"
+	<string.h>
+
+1713212607 c:\users\sirin\onedrive\desktop\aprentissagec\projet final\projet.h
+
+1714252550 source:c:\users\sirin\onedrive\desktop\aprentissagec\projet final\main.c
+	<stdio.h>
+	<stdlib.h>
+	"projet.h"
+
